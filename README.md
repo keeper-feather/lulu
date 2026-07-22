@@ -2,7 +2,19 @@
 
 ## 中文说明
 
-这是洛克王国 VIP Lulu 的 Codex 原生宠物完整工作包。项目包含黄色、紫色和黑色 VIP5 三套独立的 v2 精灵图，不是运行时简单换色。
+<p align="center">
+  <img src="references/vip-lulu-three-form-strip.png" alt="洛克王国宠物精灵 VIP Lulu 的黄色、紫色与黑色 VIP5 三种形态" width="480">
+</p>
+
+本项目的角色原型是**《洛克王国》的宠物精灵 VIP Lulu**。这是一个非官方的 Codex 原生宠物适配工作包，包含黄色、紫色和黑色 VIP5 三套独立的 v2 精灵图，不是运行时简单换色。
+
+### VIP Lulu 三种形态
+
+| 黄色 Lulu | 紫色 Lulu | 黑色 VIP5 Lulu |
+| :---: | :---: | :---: |
+| <img src="helper/assets/yellow.png" alt="洛克王国黄色 VIP Lulu" width="180"> | <img src="helper/assets/purple.png" alt="洛克王国紫色 VIP Lulu" width="180"> | <img src="helper/assets/black.png" alt="洛克王国黑色 VIP5 Lulu" width="180"> |
+| 每周用量 0%–29% | 每周用量 30%–69% | 每周用量 70%–100% |
+| 初始形态 | 进阶形态 | 最高等级 VIP5 |
 
 ### 形态规则
 
@@ -95,7 +107,19 @@ node controller/vip-lulu-sync.mjs --snapshot /absolute/path/account-rate-limits.
 
 ## English README
 
-This is the complete Codex-native pet workspace for Rock Kingdom VIP Lulu. It contains three independent v2 sprite atlases—yellow, purple, and black VIP5—rather than a runtime recolor of one atlas.
+<p align="center">
+  <img src="references/vip-lulu-three-form-strip.png" alt="Yellow, purple, and black VIP5 forms of VIP Lulu from Roco Kingdom" width="480">
+</p>
+
+The character is **VIP Lulu, a pet creature from Roco Kingdom (洛克王国)**. This repository is an unofficial Codex-native pet adaptation containing three independent v2 sprite atlases—yellow, purple, and black VIP5—rather than a runtime recolor of one atlas.
+
+### Three VIP Lulu forms
+
+| Yellow Lulu | Purple Lulu | Black VIP5 Lulu |
+| :---: | :---: | :---: |
+| <img src="helper/assets/yellow.png" alt="Yellow VIP Lulu from Roco Kingdom" width="180"> | <img src="helper/assets/purple.png" alt="Purple VIP Lulu from Roco Kingdom" width="180"> | <img src="helper/assets/black.png" alt="Black VIP5 Lulu from Roco Kingdom" width="180"> |
+| Weekly usage 0%–29% | Weekly usage 30%–69% | Weekly usage 70%–100% |
+| Initial form | Advanced form | Highest VIP5 form |
 
 ### Evolution thresholds
 
