@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FF00",
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "waving",
+      "frames": [
+        "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/rows/waving/frames/waving/00.png",
+        "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/rows/waving/frames/waving/01.png",
+        "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/rows/waving/frames/waving/02.png",
+        "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/rows/waving/frames/waving/03.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

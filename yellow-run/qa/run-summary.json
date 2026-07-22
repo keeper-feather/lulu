@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run",
+  "spritesheet": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/final/spritesheet-extended.webp",
+  "validation": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/final/validation-extended.json",
+  "chroma_despill": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/look-directions.png",
+  "direction_semantics": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/direction-semantics.json",
+  "blind_direction_validation": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/direction-blind-validation.json",
+  "blind_review_resolution": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/blind-review-resolution.json",
+  "continuity": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/look-continuity.json",
+  "review": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/qa/review.json",
+  "package": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/packages/yellow"
+}

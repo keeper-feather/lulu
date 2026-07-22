@@ -1,0 +1,24 @@
+{
+  "visual_qa": "pass",
+  "reviewed_by": "independent-final-visual-qa-worker",
+  "directions": [
+    {"direction":"000","verdict":"pass","expected":"up","observed":"up","reason":"Both pupils sit high in the eye apertures and the centered face is visibly lifted."},
+    {"direction":"022.5","verdict":"warning","expected":"up-right","observed":"up-right with subtle vertical cue","reason":"Beak, pupils, and facial plane shift screen-right; elevation is subtle but coherent between 000 and 090 without reversal."},
+    {"direction":"045","verdict":"warning","expected":"up-right","observed":"up-right with subtle vertical cue","reason":"The three-quarter face clearly turns right; upward elevation is mild but the labeled 000-to-090 progression preserves the intended quadrant."},
+    {"direction":"067.5","verdict":"warning","expected":"up-right","observed":"near-right up-right","reason":"The beak and facial surface strongly point right; the small remaining upward cue is appropriate near 090 and coherent in the loop."},
+    {"direction":"090","verdict":"pass","expected":"right","observed":"right","reason":"Unmistakable screen-right profile with the beak projecting beyond the head center."},
+    {"direction":"112.5","verdict":"pass","expected":"down-right","observed":"down-right","reason":"The face remains right while lowered pupils and head pitch clearly begin the descent toward 180."},
+    {"direction":"135","verdict":"warning","expected":"down-right","observed":"down-right with subtle horizontal cue","reason":"The lowered face retains a slight right offset and the bowed head clearly reads down; blind horizontal ambiguity is minor in the coherent 090-to-180 arc."},
+    {"direction":"157.5","verdict":"warning","expected":"down-right","observed":"near-down down-right","reason":"Only a slight right bias remains while the deep bow is unmistakably down and advances naturally into 180."},
+    {"direction":"180","verdict":"pass","expected":"down","observed":"down","reason":"Centered, deeply bowed head with both pupils and beak directed toward the ground."},
+    {"direction":"202.5","verdict":"pass","expected":"down-left","observed":"down-left","reason":"The beak and face turn left while the crouched posture and lowered gaze remain clearly down."},
+    {"direction":"225","verdict":"warning","expected":"down-left","observed":"down-left with subtle vertical cue","reason":"The profile clearly points left and remains somewhat lowered; the 180-to-270 loop context confirms the quadrant."},
+    {"direction":"247.5","verdict":"warning","expected":"down-left","observed":"near-left down-left","reason":"The beak projects left in profile; the slight remaining downward pitch is appropriate near 270 and never reverses."},
+    {"direction":"270","verdict":"pass","expected":"left","observed":"left","reason":"Unmistakable screen-left profile with the beak projecting left of the head center."},
+    {"direction":"292.5","verdict":"pass","expected":"up-left","observed":"up-left","reason":"The beak and facial plane point left while the visible pupil and head angle lift upward."},
+    {"direction":"315","verdict":"pass","expected":"up-left","observed":"up-left","reason":"Three-quarter face remains left while raised pupils and head pitch clearly read upward."},
+    {"direction":"337.5","verdict":"warning","expected":"up-left","observed":"near-up up-left","reason":"A slight left facial bias remains while raised pupils clearly read up immediately before 000."}
+  ],
+  "warnings_accepted": true,
+  "warning_basis": "All warnings affect intermediate 22.5-degree directions only. The four cardinal hard gates pass, labeled normal-size review confirms every quadrant, and the ordered loop has no reversal."
+}

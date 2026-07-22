@@ -1,0 +1,160 @@
+{
+  "ok": true,
+  "reviewRequired": true,
+  "medianDiffPixels": 2368.0,
+  "warnings": [
+    "022.5->045 diff is a local outlier (2289 pixels vs neighbor average 1536)",
+    "157.5->180 diff is a local outlier (5858 pixels vs neighbor average 2797)",
+    "157.5->180 sprite area ratio is high (1.36)",
+    "337.5->000 diff is a local outlier (9875 pixels vs neighbor average 1682)",
+    "337.5->000 center shift is high (18.0px)",
+    "337.5->000 sprite area ratio is high (1.68)"
+  ],
+  "alphaHoles": [],
+  "pairs": [
+    {
+      "from": "000",
+      "to": "022.5",
+      "firstPixels": 22340,
+      "secondPixels": 21698,
+      "diffPixels": 1858,
+      "centerDelta": 1.8027756377319946,
+      "areaRatio": 1.0295879804590284
+    },
+    {
+      "from": "022.5",
+      "to": "045",
+      "firstPixels": 21698,
+      "secondPixels": 20838,
+      "diffPixels": 2289,
+      "centerDelta": 4.272001872658765,
+      "areaRatio": 1.0412707553508014
+    },
+    {
+      "from": "045",
+      "to": "067.5",
+      "firstPixels": 20838,
+      "secondPixels": 20236,
+      "diffPixels": 1214,
+      "centerDelta": 2.0615528128088303,
+      "areaRatio": 1.0297489622455032
+    },
+    {
+      "from": "067.5",
+      "to": "090",
+      "firstPixels": 20236,
+      "secondPixels": 20593,
+      "diffPixels": 2545,
+      "centerDelta": 6.5,
+      "areaRatio": 1.0176418264479146
+    },
+    {
+      "from": "090",
+      "to": "112.5",
+      "firstPixels": 20593,
+      "secondPixels": 20365,
+      "diffPixels": 2556,
+      "centerDelta": 5.385164807134504,
+      "areaRatio": 1.0111956788607905
+    },
+    {
+      "from": "112.5",
+      "to": "135",
+      "firstPixels": 20365,
+      "secondPixels": 19601,
+      "diffPixels": 2198,
+      "centerDelta": 3.5355339059327378,
+      "areaRatio": 1.038977603183511
+    },
+    {
+      "from": "135",
+      "to": "157.5",
+      "firstPixels": 19601,
+      "secondPixels": 18280,
+      "diffPixels": 2820,
+      "centerDelta": 6.0,
+      "areaRatio": 1.0722647702407002
+    },
+    {
+      "from": "157.5",
+      "to": "180",
+      "firstPixels": 18280,
+      "secondPixels": 13441,
+      "diffPixels": 5858,
+      "centerDelta": 7.158910531638177,
+      "areaRatio": 1.3600178558142995
+    },
+    {
+      "from": "180",
+      "to": "202.5",
+      "firstPixels": 13441,
+      "secondPixels": 13330,
+      "diffPixels": 2774,
+      "centerDelta": 6.18465843842649,
+      "areaRatio": 1.0083270817704426
+    },
+    {
+      "from": "202.5",
+      "to": "225",
+      "firstPixels": 13330,
+      "secondPixels": 13365,
+      "diffPixels": 1559,
+      "centerDelta": 2.0,
+      "areaRatio": 1.0026256564141036
+    },
+    {
+      "from": "225",
+      "to": "247.5",
+      "firstPixels": 13365,
+      "secondPixels": 13464,
+      "diffPixels": 1359,
+      "centerDelta": 1.5811388300841898,
+      "areaRatio": 1.0074074074074073
+    },
+    {
+      "from": "247.5",
+      "to": "270",
+      "firstPixels": 13464,
+      "secondPixels": 13011,
+      "diffPixels": 2447,
+      "centerDelta": 7.158910531638177,
+      "areaRatio": 1.0348166935669818
+    },
+    {
+      "from": "270",
+      "to": "292.5",
+      "firstPixels": 13011,
+      "secondPixels": 13685,
+      "diffPixels": 2880,
+      "centerDelta": 3.1622776601683795,
+      "areaRatio": 1.0518023211129044
+    },
+    {
+      "from": "292.5",
+      "to": "315",
+      "firstPixels": 13685,
+      "secondPixels": 13517,
+      "diffPixels": 1598,
+      "centerDelta": 1.5,
+      "areaRatio": 1.0124287933713103
+    },
+    {
+      "from": "315",
+      "to": "337.5",
+      "firstPixels": 13517,
+      "secondPixels": 13302,
+      "diffPixels": 1506,
+      "centerDelta": 2.0615528128088303,
+      "areaRatio": 1.0161629830100736
+    },
+    {
+      "from": "337.5",
+      "to": "000",
+      "firstPixels": 13302,
+      "secondPixels": 22340,
+      "diffPixels": 9875,
+      "centerDelta": 17.95132307101624,
+      "areaRatio": 1.6794466997443993
+    }
+  ]
+}

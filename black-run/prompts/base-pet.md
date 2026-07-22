@@ -1,0 +1,7 @@
+Create one clean full-body reference sprite for Codex pet VIP Lulu — Black.
+
+Pet identity: Use only the approved black growth form: compact nearly spherical baby owl, enormous glossy violet eyes with white rings, tiny centered orange diamond beak, white scalloped lower belly, tiny orange feet, side feather tufts, pointed head corners, one short near-black curled top forelock, and the unmistakable white V-shaped forehead marking from the game reference. Preserve proportions and markings exactly; this is a distinct growth form, not a programmatic recolor..
+Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `flat-vector`: Flat vector-style mascot with simple geometric forms, crisp color areas, clean outline, and minimal shading. User style notes: Match the approved HD three-form preview and black game thumbnail exactly: polished high-resolution 2D browser-game cel art, crisp near-black outlines, smooth curves, charcoal/deep-violet body, restrained highlights, exact white forehead V marking, no redesign..
+
+
+Place a single centered pose on a perfectly flat pure user-selected #00FF00 chroma-key background. Keep the full pet visible, compact, readable at 192x208, and easy to animate. Preserve approved reference identity cues. No scenery, text, borders, checkerboard transparency, shadows, glows, detached effects, or extra props. Keep #00FF00 and close colors out of the pet, props, highlights, and effects.

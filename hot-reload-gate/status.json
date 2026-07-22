@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "attempt": 3,
+  "source_hash": "dbc7224c4c5a7cf3e185b68c246a1cf489d7d2ed868efa9dfea6871a71c8b45a",
+  "yellow_hash": "bd4ed157898430ee57e40e6d4fdb5711344a41d85d84d17cb4f67959abace003",
+  "disk_switch_verified": true,
+  "native_window_observed": true,
+  "user_verdict": "first switch failed",
+  "observation_window_seconds": 60,
+  "restored_original": false,
+  "installed_variant": "yellow",
+  "reason": "Starting from a visible yellow pet, the active file was atomically switched to the distinct valid old atlas. The user observed no appearance change within the 60-second no-refresh window. The first required switch therefore failed and the native pet caches its selected atlas.",
+  "restored_after_gate": "yellow",
+  "next_step": "Keep the validated yellow package installed. Automatic usage-driven evolution cannot meet the native no-refresh requirement; choose manual Refresh switching or a standalone desktop pet before producing the remaining variants."
+}

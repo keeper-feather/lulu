@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "input": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/decoded/look-anchor-repair-270-v2.png",
+  "output": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/decoded/look-anchors/270.png",
+  "source_bbox": [
+    251,
+    241,
+    959,
+    937
+  ],
+  "scale": 0.2570621468926554,
+  "offset": [
+    5,
+    14
+  ],
+  "output_size": [
+    192,
+    208
+  ]
+}
