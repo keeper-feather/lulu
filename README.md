@@ -33,8 +33,16 @@ packages/vip-lulu/
   evolution-state.json     # 最近一次切换状态
 
 controller/
-  vip-lulu-sync.mjs        # 周用量阶段判断与原子换图
+  vip-lulu-sync.mjs        # 真实周额度读取、阶段判断与原子换图
   README.md                # 控制器使用说明
+
+helper/
+  VIPLuluAlert.m           # AppKit Lulu 气泡辅助程序
+  assets/                  # 三种目标形态的透明提醒图
+
+scripts/
+  install.sh               # 安装宠物、气泡程序和 LaunchAgent
+  uninstall-monitor.sh     # 仅卸载后台检测，保留宠物资产
 
 yellow-run/ purple-run/ black-run/
   # 三套完整 hatch-pet 生成、帧提取、方向 QA 和校验产物
@@ -43,16 +51,33 @@ references/                # 用户提供的 Lulu 参考图
 docs/                      # 设计规格与门禁记录
 ```
 
-### 周用量切换器
+### 自动安装与检测
 
-切换器只读取本机 Codex app-server 的只读 `account/rateLimits/read` 响应快照，不读取认证文件、不访问外网、不自行估算 token：
+在仓库根目录执行：
 
 ```bash
-node controller/vip-lulu-sync.mjs \
-  --snapshot /absolute/path/account-rate-limits.json
+./scripts/install.sh
 ```
 
-快照必须包含唯一的 `windowDurationMins: 10080` 周窗口和 `usedPercent`。切换器会校验目标图集、同目录原子替换 `spritesheet.webp`，并写入 `evolution-state.json`。由于 Codex 原生宠物会缓存图集，切换后请在 Pets 页面点击一次 **Refresh**。
+安装器会安装三套图集、编译 AppKit 气泡程序，并加载用户级 LaunchAgent。后台任务每 5 分钟直接启动 Codex 桌面应用附带的 app-server，通过只读 `account/rateLimits/read` 获取真实额度；不读取认证文件、不估算 token，也不需要手工生成快照。
+
+同一周窗口只允许黄色 → 紫色 → 黑色，周窗口 `resetsAt` 变化后才允许恢复黄色。到达 30% 或 70% 且形态实际提升时，目标图集会被原子准备好，Lulu 在屏幕右下显示约 8 秒的气泡：
+
+> vip等级提升，请到pets升级
+
+Codex 原生宠物会缓存精灵图，所以看到提醒后仍需到 Pets 点击一次 **Refresh**。后台读取失败会保留当前形态并写入日志，不会猜测或降级。
+
+日志：`~/.local/share/vip-lulu/logs/sync.log` 和 `sync-error.log`。只卸载后台检测、保留宠物资产：
+
+```bash
+./scripts/uninstall-monitor.sh
+```
+
+`--snapshot` 仍保留用于离线测试：
+
+```bash
+node controller/vip-lulu-sync.mjs --snapshot /absolute/path/account-rate-limits.json
+```
 
 ### 校验
 
@@ -66,12 +91,7 @@ node controller/vip-lulu-sync.mjs \
 
 ### Git
 
-本目录已执行 `git init`。当前只初始化仓库，没有自动提交；你可以在检查文件后自行执行：
-
-```bash
-git add .
-git commit -m "Add VIP Lulu pet package"
-```
+仓库远程地址为 `git@github.com:keeper-feather/lulu.git`，主分支为 `main`。
 
 ## English README
 
@@ -96,18 +116,23 @@ All three forms use the same pet identity, `vip-lulu`. Each atlas follows the Co
 
 ### Layout
 
-`packages/vip-lulu/` is the installable package. `spritesheet.webp` is the active atlas (initially yellow), and `variants/` stores the three validated alternatives. `controller/vip-lulu-sync.mjs` evaluates a weekly rate-limit snapshot and performs an atomic variant switch. The `yellow-run`, `purple-run`, and `black-run` folders preserve the full generation and QA evidence. `references/` contains project-local copies of the supplied Lulu references.
+`packages/vip-lulu/` is the installable package. `spritesheet.webp` is the active atlas (initially yellow), and `variants/` stores the three validated alternatives. `controller/vip-lulu-sync.mjs` reads the real weekly Codex rate limit and performs an atomic variant switch. `helper/` contains the non-activating AppKit bubble, and `scripts/` contains the installer and monitor uninstaller. The three run folders preserve generation and QA evidence.
 
-### Usage controller
+### Automatic installation and monitoring
 
 ```bash
-node controller/vip-lulu-sync.mjs \
-  --snapshot /absolute/path/account-rate-limits.json
+./scripts/install.sh
 ```
 
-The adapter consumes only a read-only local `account/rateLimits/read` snapshot. It does not read credentials, access the network, or estimate tokens. The snapshot must expose one `windowDurationMins: 10080` weekly bucket and a `usedPercent`. The controller validates the target atlas, atomically replaces `spritesheet.webp`, and writes `evolution-state.json`.
+The installer installs all three atlases, builds the AppKit alert helper, and loads a per-user LaunchAgent. Every five minutes, the monitor starts the app-server bundled with the Codex desktop app and calls the read-only `account/rateLimits/read` method. It does not read credentials or estimate token usage.
+
+Within one weekly window, stages only move yellow → purple → black. A new `resetsAt` window permits the reset to yellow. On an actual upgrade at 30% or 70%, Lulu displays this message for about eight seconds without stealing focus:
+
+> vip等级提升，请到pets升级
 
 Codex's native pet view caches sprite sheets. After a stage change, click **Refresh** once in the Pets page for the new form to appear.
+
+Logs are stored at `~/.local/share/vip-lulu/logs/sync.log` and `sync-error.log`. Run `./scripts/uninstall-monitor.sh` to remove only the background monitor while preserving pet assets. The `--snapshot` option remains available for offline tests.
 
 ### Validation and sources
 
@@ -117,9 +142,4 @@ Sources: [VIP Lulu growth reference](https://roco.fandom.com/zh/wiki/VIP_Lulu_%E
 
 ### Git repository
 
-`git init` has been run in this directory. No commit was created automatically:
-
-```bash
-git add .
-git commit -m "Add VIP Lulu pet package"
-```
+The `main` branch is connected to `git@github.com:keeper-feather/lulu.git`.

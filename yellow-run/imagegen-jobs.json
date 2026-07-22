@@ -248,7 +248,9 @@
         "may_derive": false,
         "reason": "state requires its own generated animation semantics"
       },
-      "mirror_policy": {}
+      "mirror_policy": {},
+      "source_path": "decoded/waving.png",
+      "completed_at": "2026-07-22T10:49:30Z"
     },
     {
       "id": "jumping",
@@ -295,7 +297,9 @@
         "may_derive": false,
         "reason": "state requires its own generated animation semantics"
       },
-      "mirror_policy": {}
+      "mirror_policy": {},
+      "source_path": "decoded/jumping.png",
+      "completed_at": "2026-07-22T10:49:30Z"
     },
     {
       "id": "failed",
@@ -436,7 +440,9 @@
         "may_derive": false,
         "reason": "state requires its own generated animation semantics"
       },
-      "mirror_policy": {}
+      "mirror_policy": {},
+      "source_path": "decoded/running.png",
+      "completed_at": "2026-07-22T10:49:30Z"
     },
     {
       "id": "review",

@@ -1,16 +1,16 @@
 {
   "visual_qa": "pass",
   "repair_required": false,
-  "summary": "All nine standard rows and all sixteen look directions pass final visual QA after repairing waving, jumping, and waiting with stable-slot extraction.",
+  "summary": "All nine standard rows and all sixteen look directions pass final visual QA after adding connected golden whirlwind magic to waving, jumping, and running.",
   "rows": [
     {"row":0,"state":"idle","verdict":"pass","reason":"Stable identity and baseline with blink, wink, and subtle expression variation."},
-    {"row":1,"state":"running-right","verdict":"pass","reason":"Consistent screen-right gait without clipping, detached effects, or scale pop."},
-    {"row":2,"state":"running-left","verdict":"pass","reason":"Consistent screen-left mirrored gait with stable identity, scale, and timing."},
-    {"row":3,"state":"waving","verdict":"pass","reason":"Stable body and baseline while the wing performs a clear unclipped wave."},
-    {"row":4,"state":"jumping","verdict":"pass","reason":"Consistent within-row scale and a clear ground-rise-apex-fall-ground arc without clipping or effects."},
+    {"row":1,"state":"running-right","verdict":"pass","reason":"Consistent screen-right wing-spread flight without active magic, clipping, or scale pop."},
+    {"row":2,"state":"running-left","verdict":"pass","reason":"Consistent screen-left wing-spread flight without active magic, clipping, or scale pop."},
+    {"row":3,"state":"waving","verdict":"pass","reason":"Stable body and baseline with a connected, unclipped golden whirlwind growing from the raised wing."},
+    {"row":4,"state":"jumping","verdict":"pass","reason":"Clear rise-apex-fall arc with a connected golden whirlwind cradle and no clipping."},
     {"row":5,"state":"failed","verdict":"pass","reason":"Coherent sad-to-bowed-to-recovery cycle without detached symbols."},
     {"row":6,"state":"waiting","verdict":"pass","reason":"Consistent body size and baseline with an expectant head-tilt and expression cycle."},
-    {"row":7,"state":"running","verdict":"pass","reason":"Active thinking and working gestures communicate processing without new props."},
+    {"row":7,"state":"running","verdict":"pass","reason":"Active processing gestures carry a connected low-intensity golden wind ribbon without literal locomotion."},
     {"row":8,"state":"review","verdict":"pass","reason":"Focused eye, lean, blink, and chin-wing gestures clearly communicate review."}
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "frames_root": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames",
+  "frames_root": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden",
   "states": [
     "idle",
     "running-right",
@@ -26,10 +26,10 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22531,
+          "nontransparent_pixels": 22427,
           "bbox": [
             5,
             14,
@@ -37,29 +37,29 @@
             194
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 244
+          "chroma_adjacent_pixels": 67
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23934,
+          "nontransparent_pixels": 24036,
           "bbox": [
             5,
             7,
             187,
-            200
+            201
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 271
+          "chroma_adjacent_pixels": 79
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22418,
+          "nontransparent_pixels": 22319,
           "bbox": [
             5,
             15,
@@ -67,29 +67,29 @@
             193
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 259
+          "chroma_adjacent_pixels": 79
         },
         {
           "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/03.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22862,
+          "nontransparent_pixels": 22965,
           "bbox": [
             5,
-            12,
+            11,
             187,
             196
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 259
+          "chroma_adjacent_pixels": 80
         },
         {
           "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/04.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23319,
+          "nontransparent_pixels": 23207,
           "bbox": [
             5,
             10,
@@ -97,14 +97,14 @@
             197
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 272
+          "chroma_adjacent_pixels": 78
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/idle/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/idle/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22649,
+          "nontransparent_pixels": 22554,
           "bbox": [
             5,
             12,
@@ -112,7 +112,7 @@
             195
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 257
+          "chroma_adjacent_pixels": 76
         }
       ]
     },
@@ -127,7 +127,7 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22740,
@@ -142,7 +142,7 @@
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23784,
@@ -157,7 +157,7 @@
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 24303,
@@ -172,7 +172,7 @@
         },
         {
           "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/03.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 21058,
@@ -187,7 +187,7 @@
         },
         {
           "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/04.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22482,
@@ -202,7 +202,7 @@
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 25052,
@@ -217,7 +217,7 @@
         },
         {
           "index": 6,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/06.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23410,
@@ -232,7 +232,7 @@
         },
         {
           "index": 7,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-right/07.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-right/07.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22878,
@@ -258,7 +258,7 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22740,
@@ -273,7 +273,7 @@
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23784,
@@ -288,7 +288,7 @@
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 24303,
@@ -303,7 +303,7 @@
         },
         {
           "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/03.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 21058,
@@ -318,7 +318,7 @@
         },
         {
           "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/04.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22482,
@@ -333,7 +333,7 @@
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 25052,
@@ -348,7 +348,7 @@
         },
         {
           "index": 6,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/06.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23410,
@@ -363,7 +363,7 @@
         },
         {
           "index": 7,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running-left/07.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running-left/07.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22878,
@@ -389,25 +389,25 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waving/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waving/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22193,
+          "nontransparent_pixels": 22230,
           "bbox": [
             5,
-            17,
+            16,
             187,
             191
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 175
+          "chroma_adjacent_pixels": 42
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waving/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waving/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17494,
+          "nontransparent_pixels": 18433,
           "bbox": [
             5,
             30,
@@ -415,29 +415,29 @@
             177
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 149
+          "chroma_adjacent_pixels": 34
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waving/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waving/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 18747,
+          "nontransparent_pixels": 18785,
           "bbox": [
             5,
-            28,
+            32,
             187,
-            180
+            176
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 151
+          "chroma_adjacent_pixels": 52
         },
         {
           "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waving/03.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waving/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22363,
+          "nontransparent_pixels": 22290,
           "bbox": [
             5,
             16,
@@ -445,7 +445,7 @@
             192
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 202
+          "chroma_adjacent_pixels": 52
         }
       ]
     },
@@ -460,78 +460,78 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/jumping/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/jumping/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20348,
-          "bbox": [
-            5,
-            22,
-            187,
-            185
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 216
-        },
-        {
-          "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/jumping/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 17570,
-          "bbox": [
-            5,
-            27,
-            187,
-            181
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 202
-        },
-        {
-          "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/jumping/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 17579,
-          "bbox": [
-            5,
-            27,
-            187,
-            180
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 196
-        },
-        {
-          "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/jumping/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 17552,
-          "bbox": [
-            5,
-            27,
-            187,
-            181
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 193
-        },
-        {
-          "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/jumping/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 20122,
+          "nontransparent_pixels": 19890,
           "bbox": [
             5,
             23,
             187,
-            185
+            184
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 192
+          "chroma_adjacent_pixels": 73
+        },
+        {
+          "index": 1,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/jumping/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21819,
+          "bbox": [
+            5,
+            12,
+            187,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 277
+        },
+        {
+          "index": 2,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/jumping/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19635,
+          "bbox": [
+            5,
+            12,
+            187,
+            196
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 357
+        },
+        {
+          "index": 3,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/jumping/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21810,
+          "bbox": [
+            5,
+            12,
+            187,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 263
+        },
+        {
+          "index": 4,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/jumping/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19978,
+          "bbox": [
+            5,
+            23,
+            187,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 83
         }
       ]
     },
@@ -546,40 +546,40 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23762,
+          "nontransparent_pixels": 23815,
           "bbox": [
             5,
-            9,
+            8,
             187,
             199
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 378
+          "chroma_adjacent_pixels": 111
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23159,
+          "nontransparent_pixels": 23008,
           "bbox": [
             5,
             12,
             187,
-            196
+            195
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 315
+          "chroma_adjacent_pixels": 104
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23420,
+          "nontransparent_pixels": 23314,
           "bbox": [
             5,
             14,
@@ -587,29 +587,29 @@
             194
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 341
+          "chroma_adjacent_pixels": 106
         },
         {
           "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/03.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 21991,
+          "nontransparent_pixels": 21844,
           "bbox": [
             5,
             23,
             187,
-            185
+            184
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 305
+          "chroma_adjacent_pixels": 108
         },
         {
           "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/04.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 18820,
+          "nontransparent_pixels": 18797,
           "bbox": [
             5,
             35,
@@ -617,14 +617,14 @@
             172
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 266
+          "chroma_adjacent_pixels": 95
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20303,
+          "nontransparent_pixels": 20215,
           "bbox": [
             5,
             27,
@@ -632,29 +632,14 @@
             180
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 299
+          "chroma_adjacent_pixels": 117
         },
         {
           "index": 6,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/06.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/06.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23362,
-          "bbox": [
-            5,
-            11,
-            187,
-            197
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 320
-        },
-        {
-          "index": 7,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/failed/07.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 23033,
+          "nontransparent_pixels": 23187,
           "bbox": [
             5,
             11,
@@ -662,7 +647,22 @@
             196
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 357
+          "chroma_adjacent_pixels": 102
+        },
+        {
+          "index": 7,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/failed/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22869,
+          "bbox": [
+            5,
+            12,
+            187,
+            196
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 133
         }
       ]
     },
@@ -677,10 +677,10 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23672,
+          "nontransparent_pixels": 23701,
           "bbox": [
             5,
             10,
@@ -688,14 +688,14 @@
             197
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 233
+          "chroma_adjacent_pixels": 66
         },
         {
           "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/01.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 24928,
+          "nontransparent_pixels": 24912,
           "bbox": [
             5,
             10,
@@ -703,59 +703,14 @@
             198
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 237
+          "chroma_adjacent_pixels": 71
         },
         {
           "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/02.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 24094,
-          "bbox": [
-            5,
-            9,
-            187,
-            199
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 229
-        },
-        {
-          "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 24666,
-          "bbox": [
-            5,
-            6,
-            187,
-            201
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 239
-        },
-        {
-          "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 24307,
-          "bbox": [
-            5,
-            9,
-            187,
-            199
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 224
-        },
-        {
-          "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/waiting/05.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 23967,
+          "nontransparent_pixels": 23935,
           "bbox": [
             5,
             9,
@@ -763,7 +718,52 @@
             198
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 223
+          "chroma_adjacent_pixels": 65
+        },
+        {
+          "index": 3,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24705,
+          "bbox": [
+            5,
+            6,
+            187,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 77
+        },
+        {
+          "index": 4,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24173,
+          "bbox": [
+            5,
+            9,
+            187,
+            198
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 65
+        },
+        {
+          "index": 5,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23827,
+          "bbox": [
+            5,
+            10,
+            187,
+            198
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 66
         }
       ]
     },
@@ -778,10 +778,70 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23093,
+          "nontransparent_pixels": 19837,
+          "bbox": [
+            5,
+            20,
+            187,
+            187
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 92
+        },
+        {
+          "index": 1,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24037,
+          "bbox": [
+            5,
+            15,
+            187,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 136
+        },
+        {
+          "index": 2,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22682,
+          "bbox": [
+            5,
+            10,
+            187,
+            197
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 137
+        },
+        {
+          "index": 3,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16716,
+          "bbox": [
+            5,
+            27,
+            187,
+            180
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 125
+        },
+        {
+          "index": 4,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22897,
           "bbox": [
             5,
             12,
@@ -789,82 +849,22 @@
             196
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 231
-        },
-        {
-          "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22715,
-          "bbox": [
-            5,
-            19,
-            187,
-            188
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 200
-        },
-        {
-          "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 24489,
-          "bbox": [
-            5,
-            6,
-            187,
-            201
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 238
-        },
-        {
-          "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 24090,
-          "bbox": [
-            7,
-            5,
-            184,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 257
-        },
-        {
-          "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 24375,
-          "bbox": [
-            5,
-            9,
-            187,
-            199
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 264
+          "chroma_adjacent_pixels": 216
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/running/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/running/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 23638,
+          "nontransparent_pixels": 21995,
           "bbox": [
             5,
-            12,
+            16,
             187,
-            195
+            191
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 260
+          "chroma_adjacent_pixels": 118
         }
       ]
     },
@@ -879,55 +879,10 @@
       "frames": [
         {
           "index": 0,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/00.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22736,
-          "bbox": [
-            5,
-            13,
-            187,
-            195
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 315
-        },
-        {
-          "index": 1,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 23777,
-          "bbox": [
-            5,
-            9,
-            187,
-            198
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 300
-        },
-        {
-          "index": 2,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22823,
-          "bbox": [
-            5,
-            13,
-            187,
-            194
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 328
-        },
-        {
-          "index": 3,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22745,
+          "nontransparent_pixels": 22844,
           "bbox": [
             5,
             12,
@@ -935,14 +890,59 @@
             195
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 308
+          "chroma_adjacent_pixels": 123
+        },
+        {
+          "index": 1,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23863,
+          "bbox": [
+            5,
+            9,
+            187,
+            199
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 101
+        },
+        {
+          "index": 2,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22754,
+          "bbox": [
+            5,
+            13,
+            187,
+            194
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 70
+        },
+        {
+          "index": 3,
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22661,
+          "bbox": [
+            5,
+            12,
+            187,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 87
         },
         {
           "index": 4,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/04.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 25372,
+          "nontransparent_pixels": 25397,
           "bbox": [
             5,
             10,
@@ -950,14 +950,14 @@
             197
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 378
+          "chroma_adjacent_pixels": 103
         },
         {
           "index": 5,
-          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/work/vip-lulu-evolution/yellow-run/frames/review/05.png",
+          "file": "/Users/keeper/Documents/Codex/2026-07-21/hatch-pet-users-keeper-codex-skills/code/vip-lulu-pets/yellow-run/frames-golden/review/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22310,
+          "nontransparent_pixels": 22322,
           "bbox": [
             5,
             14,
@@ -965,7 +965,7 @@
             193
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 310
+          "chroma_adjacent_pixels": 97
         }
       ]
     }
